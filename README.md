@@ -5,7 +5,7 @@ Built with plain HTML, CSS and JavaScript. No build step, no backend and no API 
 
 # Cafe Finder home screen<img width="1280" height="900" alt="home" src="https://github.com/user-attachments/assets/9e88c475-f14c-4a50-a976-48d1baf9a9b9" />
 
-# Link: https://cafe-finder-swart.vercel.app/
+## Link: https://cafe-finder-swart.vercel.app/
 
 ## Features
 
